@@ -132,7 +132,7 @@ const LoggedInNavbar = () => {
               </div>
               <hr className={css.hr} />
               <div className={css.prflDiv}>
-                <Link to="user/koushil" className={css.menuItem}>
+                <Link to="user/achi-venkata-eswar/" className={css.menuItem}>
                   Public Profile
                 </Link>
                 <Link
