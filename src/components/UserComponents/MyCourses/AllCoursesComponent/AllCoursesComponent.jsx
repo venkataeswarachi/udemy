@@ -203,7 +203,7 @@ const AllCoursesComponent = () => {
             filterType="filterByInstructor"
             defaultValue={filterByInstructorOptions[0]}
             value={filters.filterByInstructor}
-            setValue={setFilers}
+            setValue="Ramesh Fadatare"
             multipleOptions={false}
             options={filterByInstructorOptions}
           />
